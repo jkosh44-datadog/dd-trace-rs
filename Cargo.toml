@@ -23,10 +23,10 @@ authors = ["Datadog Inc. <info@datadoghq.com>"]
 
 [workspace.dependencies]
 # Libdatadog dependencies - change to a stable version once we release
-libdd-data-pipeline = { version = "1.0.0", default-features = false }
-libdd-trace-utils = { version = "1.0.0", default-features = false }
-libdd-telemetry = { version = "1.0.0", default-features = false }
-libdd-common = { version = "1.0.0", default-features = false }
+libdd-data-pipeline = { git = "https://github.com/DataDog/libdatadog.git", rev = "c65d7680109c92f49195b9a9314c9c301fc29f32", default-features = false }
+libdd-trace-utils = { git = "https://github.com/DataDog/libdatadog.git", rev = "c65d7680109c92f49195b9a9314c9c301fc29f32", default-features = false }
+libdd-telemetry = { git = "https://github.com/DataDog/libdatadog.git", rev = "c65d7680109c92f49195b9a9314c9c301fc29f32", default-features = false }
+libdd-common = { git = "https://github.com/DataDog/libdatadog.git", rev = "c65d7680109c92f49195b9a9314c9c301fc29f32", default-features = false }
 opentelemetry_sdk = { version = "0.31.0", features = [
     "trace",
 ], default-features = false }

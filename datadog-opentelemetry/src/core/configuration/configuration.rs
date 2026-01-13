@@ -316,6 +316,7 @@ impl<T: Clone + ConfigurationValueProvider> ConfigurationProvider for ConfigItem
             value: self.value().get_configuration_value(),
             origin: self.source().into(),
             config_id: self.config_id.clone(),
+            seq_id: None,
         }
     }
 }
@@ -435,6 +436,7 @@ impl<T: Clone + ConfigurationValueProvider + Deref> ConfigurationProvider
             value: self.value().get_configuration_value(),
             origin: self.source().into(),
             config_id,
+            seq_id: None,
         }
     }
 }
